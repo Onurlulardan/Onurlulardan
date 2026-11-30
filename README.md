@@ -1,6 +1,6 @@
 # Onur Altuntaş
 
-**Software Engineer & Technical Founder**
+**Software Developer**
 
 Building software since 2016, with over six years of professional experience across enterprise software, system architecture, and product engineering.
 
