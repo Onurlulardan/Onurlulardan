@@ -6,7 +6,7 @@ Building software since 2016, with over six years of professional experience acr
 
 My work spans the entire software lifecycle — from data models and application runtimes to infrastructure and production operations.
 
-Currently building [Revkano](https://revkano.com).
+Currently building an AI-native application platform and runtime.
 
 ---
 
