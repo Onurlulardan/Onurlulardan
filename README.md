@@ -8,7 +8,7 @@ My work spans the entire software lifecycle — from data models and application
 
 Currently building an AI-native application platform and runtime.
 
-<img src="./banner.svg" width="100%" alt="Tell your AI how your business works. Something is taking shape." />
+<img src="./assets/banner.svg" width="100%" alt="Tell your AI how your business works. Something is taking shape." />
 
 ---
 
